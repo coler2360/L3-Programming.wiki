@@ -23,6 +23,9 @@ The variables and const are but are not limited to:
 - PlayerYspeed
 - PlayerXspeed
 
+## Player
+For the player code, it will include, DrawPlayer and PlayerMovement, for example, it is an IF statement like IF RIGHT_KEYPRESSED if will then move the player according to the PlayerXSpeed it will move right on the X-axis. The meteor hit function will detect if the player is hit by a meteor and it will trigger a GameRun: False; which will end the game ending in the player's loss.
+
 
 
 
