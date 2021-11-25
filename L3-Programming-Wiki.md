@@ -12,5 +12,17 @@ The controls for the game will be the two arrows side arrows to move your player
 ## Game
 
 For the Game code, it will include the Variables and Const, it will also include the Images links for the player and meteors etc. The game code will also include the difficulty and Name prompt to determine the difficulty the player wants to play at and also the player's name/nickname etc. It will have the KeyPressed and KeyReleased statement and the function to create the meteors and have them spawning at random points on the X-axis along the top border of the game out of view. It will also include the code for the background and the window.onload function. It will also include the ColorRect function and the Bullet if statement that will teleport it back to the player's position on the X and Y axis if the bullet leaves the GameCanvas. the If statement if you lose or win the game (about health etc) and also the collision If statement between meteors and the player and between the bullet and the meteors. And lastly, function mainloop and size of the game canvas. This is what the game.html code should include.
+The variables and const are but are not limited to:
+- Playerwidth
+- PlayerHeight
+- PlayerYpos
+- PlayerXpos
+- Const LEFT_KEY: 32;
+- Const RIGHT_KEY: *;
+- Const SPACE_KEY: *;
+- PlayerYspeed
+- PlayerXspeed
+
+
 
 
