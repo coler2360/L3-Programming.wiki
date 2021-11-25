@@ -26,6 +26,10 @@ The variables and const are but are not limited to:
 ## Player
 For the player code, it will include, DrawPlayer and PlayerMovement, for example, it is an IF statement like IF RIGHT_KEYPRESSED if will then move the player according to the PlayerXSpeed it will move right on the X-axis. The meteor hit function will detect if the player is hit by a meteor and it will trigger a GameRun: False; which will end the game ending in the player's loss.
 
+## Enemy/Meteor
+For the enemy code, it will include the enemy move function and also the function to make the enemies and how many enemies will spawn depending on what difficulty is chosen by the IF difficulty easy and IF difficulty medium and IF difficulty hard functions. The enemy code will also include if the health is less than 0 then the game run will become false which ends the game resulting in the player's loss.
+
+
 
 
 
