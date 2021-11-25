@@ -29,6 +29,9 @@ For the player code, it will include, DrawPlayer and PlayerMovement, for example
 ## Enemy/Meteor
 For the enemy code, it will include the enemy move function and also the function to make the enemies and how many enemies will spawn depending on what difficulty is chosen by the IF difficulty easy and IF difficulty medium and IF difficulty hard functions. The enemy code will also include if the health is less than 0 then the game run will become false which ends the game resulting in the player's loss.
 
+## Bullet
+The Bullet code will include an IF function for the bullet's collision with the enemy/meteor, a function that makes a bullet to make the bullet which determines the size by using bullet size variables as well as using Ypos and Xpos to spawn the bullet to the player and ideally hide the bullet behind the player's image. it will also include a function to return the bullet to behind the player to be able to shoot again if the bullet misses an enemy and runs out of the game canvas height, there will also be an IF statement to make the bullet return to the player if it registers a collision (you shoot and hit the meteor) which will also get the enemy/meteor to disappear.
+
 
 
 
