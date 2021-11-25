@@ -9,4 +9,6 @@ The controls for the game will be the two arrows side arrows to move your player
 - Bullet
 - Enemy (meteors)
 
+For the Game code, it will include the Variables and Const, it will also include the Images links for the player and meteors etc. The game code will also include the difficulty and Name prompt to determine the difficulty the player wants to play at and also the players name/nickname etc. It will have the KeyPressed and KeyReleased statement
+
 
